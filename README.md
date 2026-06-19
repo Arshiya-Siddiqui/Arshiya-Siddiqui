@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Arshiya Siddiqui
 
-**Senior Cyber Security Engineer** | AI & Automation Enthusiast | Cloud Security Architect
+**Senior Cyber Security Engineer** | AI & Automation Enthusiast | Red Teamer
 
 
 ## 🚀 About Me
